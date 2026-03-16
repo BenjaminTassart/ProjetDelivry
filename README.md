@@ -57,3 +57,6 @@ python main.py
 
 ## 📊 Résultats
 L'IA a été validée sur plusieurs profils types, montrant une capacité d'économie potentielle allant de 150€/an pour un petit PRO à plus de 1800€/an pour une ENT avec un talon élevé.
+
+
+PS : Tout a été généré par IA donc GASPARD. Tu arréte de raler
