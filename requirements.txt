@@ -1,2 +1,6 @@
 pandas
 openpyxl
+streamlit
+plotly
+sqlalchemy
+bcrypt

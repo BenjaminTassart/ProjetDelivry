@@ -48,12 +48,28 @@ pip install -r requirements.txt
 ```
 
 ### Exécution
-L'application propose désormais un menu de configuration dynamique :
-```bash
-python main.py
-```
-1. **Choisir le profil** (PRO ou ENT).
-2. **Sélectionner le fichier** parmi la liste filtrée automatiquement selon le dossier.
+L'application propose désormais deux modes d'interaction :
+
+1.  **Interface Web (Recommandé - Premium)** 🚀 :
+    *   **Lancement rapide** : Double-cliquez sur `run_app.bat` (Windows).
+    *   **Alternative** : `streamlit run app.py`.
+    
+    **Fonctionnalités Clés :**
+    - 🔐 **Gestion de Comptes** : Inscription et connexion sécurisée (SQLite).
+    - 📂 **Multi-Utilisateurs** : Chaque utilisateur gère sa propre bibliothèque de graphes.
+    - 📤 **Upload de Données** : Importez vos propres fichiers Excel Enedis directement via l'interface.
+    - 📊 **Dashboard Interactif** : Visualisation dynamique avec Plotly (Zoom, Hover, Export CSV).
+
+2.  **Ligne de commande (Legacy)** :
+    ```bash
+    python main.py
+    ```
+
+### 🔐 Comptes de Test (Démo)
+Pour une évaluation rapide, utilisez les comptes pré-configurés (Déjà liés à des données) :
+- **Profil PRO** : `expert_pro` (Mot de passe : `pro123`)
+- **Profil ENT** : `usine_nord` (Mot de passe : `ent123`)
+- **Profil PRO (2)** : `boulangerie_test` (Mot de passe : `pain123`)
 
 ## 📊 Résultats
 L'IA a été validée sur plusieurs profils types, montrant une capacité d'économie potentielle allant de 150€/an pour un petit PRO à plus de 1800€/an pour une ENT avec un talon élevé.
